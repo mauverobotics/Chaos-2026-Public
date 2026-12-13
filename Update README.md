@@ -1,5 +1,5 @@
-# Chaos-2026-Private
-For Chaos team. Chaos only, contact @sdphadke if you are not supposed to be here.
+# Chaos-2026-Public
+Code for the 2026 - 2027 FLL Founders Edition Bioglow Challenge Season by team #76729 Chaos.exe.
 
 ## Table of Contents
 
